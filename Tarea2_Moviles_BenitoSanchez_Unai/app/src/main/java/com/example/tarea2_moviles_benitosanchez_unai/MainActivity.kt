@@ -56,7 +56,7 @@ fun JugadoresScreen() {
         Mensaje(
             "Doran",
             "Toplaner de T1",
-            "Doran es el toplaner de T1. Se unió al equipo a finales de 2024 y ha demostrado ser un jugador sólido con gran capacidad mecánica. Conocido por su pool de campeones diverso y su habilidad para jugar tanto tanques como carries en la línea superior.",
+            "Doran es el jugador del carril superior de T1. Se unió al equipo a finales de 2024 y ha demostrado ser un jugador sólido con gran capacidad mecánica. Conocido por su pool de campeones diverso y su habilidad para jugar tanto tanques como carries en la línea superior.",
             R.drawable.doran
         ),
         Mensaje(
